@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Japan vs Hong Kong — AI Startup Comparison</title>
+<style>
+  :root {
+    --jp: #bc002d;
+    --hk: #de2910;
+    --bg: #f7f8fa;
+    --line: #e2e5ea;
+    --pro: #1a7f37;
+    --con: #b3261e;
+    --ink: #1b1f24;
+    --muted: #5c6470;
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    margin: 0;
+    padding: 32px 16px 64px;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.5;
+  }
+  .wrap { max-width: 1100px; margin: 0 auto; }
+  h1 { font-size: 1.7rem; margin: 0 0 4px; }
+  .sub { color: var(--muted); margin: 0 0 24px; font-size: 0.95rem; }
+  .disclaimer {
+    background: #fff7e6;
+    border: 1px solid #f0d48a;
+    border-radius: 8px;
+    padding: 12px 16px;
+    font-size: 0.85rem;
+    color: #6b5400;
+    margin-bottom: 28px;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+    margin-bottom: 36px;
+  }
+  caption {
+    text-align: left;
+    font-weight: 700;
+    font-size: 1.1rem;
+    padding: 16px 16px 10px;
+    color: var(--ink);
+  }
+  th, td {
+    text-align: left;
+    padding: 12px 16px;
+    border-bottom: 1px solid var(--line);
+    vertical-align: top;
+    font-size: 0.9rem;
+  }
+  thead th {
+    background: #fafbfc;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--muted);
+  }
+  th.dim { width: 18%; font-weight: 600; color: var(--ink); }
+  th.jp-col, td.jp-col { width: 41%; }
+  th.hk-col, td.hk-col { width: 41%; }
+  .flag { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 6px; vertical-align: middle; }
+  .flag.jp { background: var(--jp); }
+  .flag.hk { background: var(--hk); }
+  tbody tr:last-child td { border-bottom: none; }
+  td strong { color: var(--ink); }
+  ul.pc { margin: 6px 0 0; padding-left: 0; list-style: none; }
+  ul.pc li { padding: 2px 0 2px 20px; position: relative; }
+  ul.pc li.pro::before { content: "▲"; color: var(--pro); position: absolute; left: 0; font-size: 0.7rem; top: 5px; }
+  ul.pc li.con::before { content: "▼"; color: var(--con); position: absolute; left: 0; font-size: 0.7rem; top: 5px; }
+  .verdict td { background: #f0f6ff; }
+  .legend { font-size: 0.8rem; color: var(--muted); margin-top: -20px; margin-bottom: 28px; }
+  .legend span { margin-right: 16px; }
+  footer { font-size: 0.78rem; color: var(--muted); margin-top: 24px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Setting Up an AI Startup: Japan vs Hong Kong</h1>
+  <p class="sub">Comparison across taxation, foreign work permissions, and finance/funding support.</p>
+
+  <div class="disclaimer">
+    <strong>Note:</strong> This is general information for orientation only, not legal, tax, or immigration advice.
+    Rates, schemes, and visa rules change frequently. Confirm current details with a qualified advisor in each
+    jurisdiction before deciding. Figures reflect commonly published rules as of 2025/2026.
+  </div>
+
+  <div class="legend">
+    <span><strong>Legend:</strong></span>
+    <span style="color:var(--pro)">▲ Advantage</span>
+    <span style="color:var(--con)">▼ Drawback</span>
+  </div>
+
+  <!-- TAXATION -->
+  <table>
+    <caption>1. Taxation</caption>
+    <thead>
+      <tr>
+        <th class="dim">Dimension</th>
+        <th class="jp-col"><span class="flag jp"></span>Japan</th>
+        <th class="hk-col"><span class="flag hk"></span>Hong Kong</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th class="dim">Corporate income tax</th>
+        <td class="jp-col">
+          Effective combined rate roughly <strong>~30–34%</strong> (national corporate tax + local inhabitant + enterprise taxes). Reduced rates apply to SMEs on the first ¥8M of income.
+          <ul class="pc">
+            <li class="con">High headline burden vs regional peers</li>
+            <li class="pro">SME reduced bracket softens early-stage load</li>
+          </ul>
+        </td>
+        <td class="hk-col">
+          Two-tiered profits tax: <strong>8.25%</strong> on first HK$2M of profits, <strong>16.5%</strong> above. Territorial system — only HK-sourced profits are taxed.
+          <ul class="pc">
+            <li class="pro">Very low rate; offshore income may be exempt</li>
+            <li class="pro">Simple, predictable regime</li>
+          </ul>
+        </td>
+      </tr>
+      <tr>
+        <th class="dim">Personal income tax</th>
+        <td class="jp-col">
+          Progressive national rates up to <strong>45%</strong> plus ~10% local inhabitant tax — top marginal effectively ~55%.
+          <ul class="pc">
+            <li class="con">High burden on founder/senior-hire salaries</li>
+          </ul>
+        </td>
+        <td class="hk-col">
+          Salaries tax capped at a <strong>standard rate of 15%</strong> (or progressive up to 17%, whichever is lower).
+          <ul class="pc">
+            <li class="pro">Low, attractive for recruiting global talent</li>
+          </ul>
+        </td>
+      </tr>
+      <tr>
+        <th class="dim">Capital gains / dividends</th>
+        <td class="jp-col">
+          Capital gains taxed (~20% for individuals on listed shares; corporate gains in ordinary income).
+          <ul class="pc">
+            <li class="con">Taxable exits and investor returns</li>
+          </ul>
+        </td>
+        <td class="hk-col">
+          <strong>No capital gains tax</strong>; no tax on dividends; no VAT/GST.
+          <ul class="pc">
+            <li class="pro">Clean exits — strong appeal to VC/angels</li>
+          </ul>
+        </td>
+      </tr>
+      <tr>
+        <th class="dim">Consumption / sales tax</th>
+        <td class="jp-col">
+          Consumption tax <strong>10%</strong>. Compliance via the "qualified invoice" system.
+          <ul class="pc">
+            <li class="con">Added compliance and pricing overhead</li>
+          </ul>
+        </td>
+        <td class="hk-col">
+          <strong>No VAT/GST/sales tax.</strong>
+          <ul class="pc">
+            <li class="pro">Lower compliance cost</li>
+          </ul>
+        </td>
+      </tr>
+      <tr>
+        <th class="dim">R&D incentives</th>
+        <td class="jp-col">
+          Generous <strong>R&D tax credits</strong> (a meaningful % of qualifying R&D expense, with enhanced rates for increased spend) — relevant for AI model/product development.
+          <ul class="pc">
+            <li class="pro">Strong support for genuine R&D-heavy AI work</li>
+          </ul>
+        </td>
+        <td class="hk-col">
+          <strong>Enhanced R&D deduction</strong>: 300% on first HK$2M of qualifying spend, 200% thereafter.
+          <ul class="pc">
+            <li class="pro">Very generous super-deduction for R&D</li>
+          </ul>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <!-- WORK PERMITS -->
+  <table>
+    <caption>2. Foreign Founders &amp; Work Permissions</caption>
+    <thead>
+      <tr>
+        <th class="dim">Dimension</th>
+        <th class="jp-col"><span class="flag jp"></span>Japan</th>
+        <th class="hk-col"><span class="flag hk"></span>Hong Kong</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th class="dim">Founder / startup visa</th>
+        <td class="jp-col">
+          <strong>Business Manager visa</strong> (needs office + capital, commonly ¥5M, or 2 employees). <strong>Startup visa</strong> programs in designated zones (e.g., Tokyo, Fukuoka) give 6–12 months to meet requirements.
+          <ul class="pc">
+            <li class="pro">Dedicated startup-visa runway in special zones</li>
+            <li class="con">Capital/office substance tests; paperwork-heavy</li>
+          </ul>
+        </td>
+        <td class="hk-col">
+          <strong>Investment-as-Entrepreneur</strong> visa for founders; broad <strong>employment visa</strong> route. Approval weighs business plan, funding, and local contribution.
+          <ul class="pc">
+            <li class="pro">Founder route well understood; English-friendly process</li>
+            <li class="con">Must show real business substance / viability</li>
+          </ul>
+        </td>
+      </tr>
+      <tr>
+        <th class="dim">Skilled talent schemes</th>
+        <td class="jp-col">
+          <strong>Highly Skilled Professional</strong> points system → fast-track PR (as quick as 1–3 years). <strong>J-Skip / J-Find</strong> for high earners and top-university grads.
+          <ul class="pc">
+            <li class="pro">Accelerated PR for high-skill hires</li>
+          </ul>
+        </td>
+        <td class="hk-col">
+          <strong>Top Talent Pass (TTPS)</strong>, <strong>QMAS</strong>, and tech-focused <strong>Technology Talent Admission (TechTAS)</strong> for fast hiring of engineers.
+          <ul class="pc">
+            <li class="pro">Multiple fast, flexible talent visas</li>
+          </ul>
+        </td>
+      </tr>
+      <tr>
+        <th class="dim">Language &amp; environment</th>
+        <td class="jp-col">
+          Business and government largely operate in <strong>Japanese</strong>; many filings need translation/local help.
+          <ul class="pc">
+            <li class="con">Language barrier for non-Japanese founders</li>
+          </ul>
+        </td>
+        <td class="hk-col">
+          <strong>English</strong> is an official language; common-law system, international workforce.
+          <ul class="pc">
+            <li class="pro">Low friction for global teams</li>
+          </ul>
+        </td>
+      </tr>
+      <tr>
+        <th class="dim">Path to permanence</th>
+        <td class="jp-col">
+          PR typically after 10 years (far less via HSP fast-track).
+          <ul class="pc">
+            <li class="pro">Clear long-term residency for committed founders</li>
+          </ul>
+        </td>
+        <td class="hk-col">
+          Permanent residency after <strong>7 years</strong> of ordinary residence.
+          <ul class="pc">
+            <li class="pro">Defined 7-year route</li>
+          </ul>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <!-- FINANCE SUPPORT -->
+  <table>
+    <caption>3. Finance, Funding &amp; Ecosystem Support</caption>
+    <thead>
+      <tr>
+        <th class="dim">Dimension</th>
+        <th class="jp-col"><span class="flag jp"></span>Japan</th>
+        <th class="hk-col"><span class="flag hk"></span>Hong Kong</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th class="dim">Government grants</th>
+        <td class="jp-col">
+          <strong>METI / JETRO</strong> subsidies, NEDO grants for AI/deep-tech, J-Startup program, subsidies for SMEs and digitalization.
+          <ul class="pc">
+            <li class="pro">Deep public funding for deep-tech R&D</li>
+            <li class="con">Applications often in Japanese, bureaucratic</li>
+          </ul>
+        </td>
+        <td class="hk-col">
+          <strong>ITF</strong> (Innovation &amp; Technology Fund), <strong>Cyberport</strong> &amp; <strong>HKSTP</strong> incubation with cash grants, rent subsidies, and matching schemes.
+          <ul class="pc">
+            <li class="pro">Strong, accessible incubator + grant pipeline</li>
+          </ul>
+        </td>
+      </tr>
+      <tr>
+        <th class="dim">VC &amp; capital access</th>
+        <td class="jp-col">
+          Large domestic market and growing CVC base; capital tends to favor warm intros and local presence.
+          <ul class="pc">
+            <li class="pro">Big home market for B2B AI</li>
+            <li class="con">Relationship-driven; slower for outsiders</li>
+          </ul>
+        </td>
+        <td class="hk-col">
+          Major financial hub; gateway to <strong>Mainland China &amp; Asia capital</strong>; active VC/PE and family offices.
+          <ul class="pc">
+            <li class="pro">Deep, international investor pool</li>
+            <li class="con">Smaller local end-market than Japan</li>
+          </ul>
+        </td>
+      </tr>
+      <tr>
+        <th class="dim">Banking &amp; capital flow</th>
+        <td class="jp-col">
+          Stable banking; corporate account opening for foreign founders can be slow.
+          <ul class="pc">
+            <li class="con">Slower account setup; FX friction</li>
+          </ul>
+        </td>
+        <td class="hk-col">
+          World-class banking, <strong>free capital movement</strong>, no FX controls, easy USD operations.
+          <ul class="pc">
+            <li class="pro">Frictionless cross-border finance</li>
+          </ul>
+        </td>
+      </tr>
+      <tr>
+        <th class="dim">Cost of operation</th>
+        <td class="jp-col">
+          Moderate-to-high office/salary costs; Tokyo expensive but talent is strong.
+          <ul class="pc">
+            <li class="pro">Excellent engineering talent pool</li>
+            <li class="con">High operating + living costs</li>
+          </ul>
+        </td>
+        <td class="hk-col">
+          <strong>Very high</strong> office rent and living costs; lean simple setup, fast incorporation.
+          <ul class="pc">
+            <li class="pro">Fast, cheap company incorporation</li>
+            <li class="con">Among the highest real-estate costs globally</li>
+          </ul>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <!-- LIVING & LIFESTYLE -->
+  <table>
+    <caption>4. Living &amp; Lifestyle (Tokyo vs Hong Kong)</caption>
+    <thead>
+      <tr>
+        <th class="dim">Dimension</th>
+        <th class="jp-col"><span class="flag jp"></span>Tokyo, Japan</th>
+        <th class="hk-col"><span class="flag hk"></span>Hong Kong</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th class="dim">Cost of living</th>
+        <td class="jp-col">
+          Cheaper overall — Numbeo puts Hong Kong roughly <strong>63% higher incl. rent</strong>. Local purchasing power ~20% higher in Tokyo.
+          <ul class="pc">
+            <li class="pro">Lower everyday costs; salaries stretch further</li>
+          </ul>
+        </td>
+        <td class="hk-col">
+          Among the most expensive cities globally, driven by housing.
+          <ul class="pc">
+            <li class="con">~63% costlier than Tokyo with rent</li>
+          </ul>
+        </td>
+      </tr>
+      <tr>
+        <th class="dim">Renting &amp; housing</th>
+        <td class="jp-col">
+          More space for the money; 1-bed city-centre ~¥201k, 3-bed ~¥373k. Note heavy move-in fees (key money).
+          <ul class="pc">
+            <li class="pro">Bigger flats, far lower rent</li>
+            <li class="con">Large upfront lease fees</li>
+          </ul>
+        </td>
+        <td class="hk-col">
+          <strong>Tiny, very expensive flats</strong>; rent +79–113% vs Tokyo; ~2.6× price per m²; price-to-income ~2.2× worse.
+          <ul class="pc">
+            <li class="con">Smallest space at the highest cost</li>
+          </ul>
+        </td>
+      </tr>
+      <tr>
+        <th class="dim">Living standard</th>
+        <td class="jp-col">
+          Higher quality-of-life scores (Numbeo ~171), better air quality, strong healthcare; exceptionally orderly and safe.
+          <ul class="pc">
+            <li class="pro">Top-tier liveability &amp; cleaner air</li>
+          </ul>
+        </td>
+        <td class="hk-col">
+          Moderate quality-of-life score (~121); equally safe; higher pollution.
+          <ul class="pc">
+            <li class="pro">Very safe, compact, convenient</li>
+            <li class="con">Higher pollution; lower QoL indices</li>
+          </ul>
+        </td>
+      </tr>
+      <tr>
+        <th class="dim">Weather</th>
+        <td class="jp-col">
+          Four distinct seasons; cold winters with occasional snow; hot humid summers; ~1,600 mm rain.
+          <ul class="pc">
+            <li class="pro">Real seasons; drier, lower humidity</li>
+            <li class="con">Genuinely cold winters</li>
+          </ul>
+        </td>
+        <td class="hk-col">
+          Subtropical; mild winters (no snow) but hot, <strong>very humid (~78%)</strong>, ~2,431 mm rain, frequent typhoons.
+          <ul class="pc">
+            <li class="pro">Mild, snow-free winters</li>
+            <li class="con">Humid, wet, typhoon-prone</li>
+          </ul>
+        </td>
+      </tr>
+      <tr>
+        <th class="dim">Culture &amp; language</th>
+        <td class="jp-col">
+          Japanese-dominant daily life; world-class food, transport, cleanliness; strong international schools.
+          <ul class="pc">
+            <li class="con">Language barrier for non-locals</li>
+          </ul>
+        </td>
+        <td class="hk-col">
+          <strong>English is official</strong> and widely usable; large expat community; easy soft landing.
+          <ul class="pc">
+            <li class="pro">English-friendly; easy to settle in</li>
+          </ul>
+        </td>
+      </tr>
+      <tr>
+        <th class="dim">Flights to Sydney</th>
+        <td class="jp-col">
+          ~9.5–10 h non-stop from Haneda (ANA, JAL, Qantas).
+          <ul class="pc">
+            <li class="pro">Frequent daily non-stops</li>
+          </ul>
+        </td>
+        <td class="hk-col">
+          <strong>~9–9.5 h</strong> non-stop (Cathay, Qantas, HK Airlines) — marginally faster.
+          <ul class="pc">
+            <li class="pro">Shortest hop to Sydney</li>
+          </ul>
+        </td>
+      </tr>
+      <tr>
+        <th class="dim">Flights to New Zealand</th>
+        <td class="jp-col">
+          ~10.5 h non-stop to Auckland, but <strong>Narita-only and seasonal</strong> (Air NZ); otherwise a connection.
+          <ul class="pc">
+            <li class="pro">Slightly faster when running</li>
+            <li class="con">Seasonal / single carrier</li>
+          </ul>
+        </td>
+        <td class="hk-col">
+          ~11 h to Auckland but <strong>daily, year-round, two carriers</strong> (Cathay, Air NZ).
+          <ul class="pc">
+            <li class="pro">More reliable year-round service</li>
+          </ul>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <!-- SUMMARY -->
+  <table>
+    <caption>5. Quick Verdict</caption>
+    <thead>
+      <tr>
+        <th class="dim">Best if you…</th>
+        <th class="jp-col"><span class="flag jp"></span>Choose Japan</th>
+        <th class="hk-col"><span class="flag hk"></span>Choose Hong Kong</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr class="verdict">
+        <th class="dim">Strategic fit</th>
+        <td class="jp-col">
+          You target a <strong>large domestic B2B market</strong>, need deep-tech R&D grants, and plan a long-term local presence with strong engineering talent — and value <strong>lower living costs, more space, and higher quality of life</strong>, while accepting higher tax, the Japanese language, and cold winters.
+        </td>
+        <td class="hk-col">
+          You want <strong>low tax, easy capital flow, English operations, fast setup</strong>, access to international + Mainland China investors, and <strong>faster, more reliable flights to Sydney and New Zealand</strong> — accepting a smaller local end-market, very high rent, tiny flats, and a hot, humid climate.
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <footer>
+    Generated as a general orientation aid. Verify all tax rates, visa rules, and grant programs with licensed
+    professionals before committing.
+  </footer>
+</div>
+</body>
+</html>
